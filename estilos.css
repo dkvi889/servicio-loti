@@ -1,0 +1,424 @@
+/*Estilo General*/
+body {
+    background-color: #F8F9FA;
+    font-family: Arial, sans-serif;
+    margin: 0; /* Elimina el borde blanco superior */
+    padding-top: 55px;
+}
+
+/* Que el menú fijo no tape los títulos al navegar */
+html {
+    scroll-padding-top: 70px;
+}
+
+header {
+    background-color: #333333;
+    padding: 10px 40px;
+    position: fixed;
+    top: 0; /* Fuerza al menú a tocar exactamente el borde de la pantalla */
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/*logo*/
+#logo{
+    float: left;
+    font-size: 24px;
+    color: #ffffff;
+    margin-top: 10px;
+}
+.slogan {
+    font-size: 14px; /* Letra más pequeñita */
+    color: #cccccc; /* Gris para que no compita con el nombre principal */
+    font-weight: normal;
+    margin-left: 5px;
+}
+/*Navegacion*/
+nav{
+    float: right;
+    margin-top: 15px;
+}
+nav ul{
+    list-style-type: none;/*eliminar viñetas*/
+    margin: 0;
+    padding: 0;
+}
+nav li{
+    display: inline-block; /*lista horizontal*/
+    margin-left: 20px;
+}
+nav a{
+    text-decoration: none;/*para quitar la linea abajo de los links*/
+    color: #ffffff;
+    font-weight: bold;
+    transition:color 0.3s;
+}
+nav a:hover{
+    color: #4da6ff; /*cambia el color al pasar el mouse*/
+}
+/*Banner principal*/
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('img/hero.jpg');
+    background-size: cover; /*ajustar imagen sin deformarla*/
+    background-position: center center; /*centrar la foto*/
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 20px;
+}
+.hero h1{
+    font-size: 3em;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+.hero p{
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+/*boton principal*/
+.btn-principal{
+    background-color: #007BFF;/*coordinado con el header*/
+    color: #ffffff;
+    padding: 15px 30px;
+    text-decoration: none;/*quitar subrayado del enlace*/
+    font-weight: bold;
+    border-radius: 8px;/*esquinas redondeadas*/
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.3);/*sombra*/
+}
+.btn-principal:hover{
+    background-color: #004470;/*mas oscuro al pasar el cursor*/
+}
+/*Seccion de servicios*/
+.sc-servicios{
+    background-color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+.sc-servicios h2{
+    color: #007BFF;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+/*tarjetas de servicio*/
+.tarjeta{
+    display: inline-block; /* listadas horizontalmente*/
+    vertical-align: top;
+    width: 30%;
+    min-width: 250px; /*para pantalla más pequeña*/
+    margin: 15px;
+    background-color: #f8f9fa;
+    border-radius: 10px;/*redondear bordes*/
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1); /*sombra base*/
+    overflow: hidden;/*mantener esquinas redondas*/
+}
+.tarjeta:hover{
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.25);/*se oscurece la sombra*/
+}
+/*Imagenes de las tarjetas*/
+.img-servicio{
+    width: 100%;
+    height: 200px;
+    background-color: #cccccc;/*fondo temporal*/
+    object-fit: cover;/*evitar que se deformen las fotos*/
+}
+.tarjeta h3{
+    color: #222222;
+    padding: 0 20px 10px 20px;
+    margin: 15px 0 0 0;
+}
+.tarjeta p{
+    color: #222222;
+    line-height: 1.5;
+    padding: 0 20px 25px 20px;
+    margin: 0;
+}
+
+/* COTIZADOR */
+.seccion-cotizador {
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 70px 20px;
+}
+.seccion-cotizador h2 {
+    color: #005f99;
+    font-size: 2.5em;
+    margin: 0 0 10px 0;
+}
+.intro-cotizador {
+    color: #222222;
+    font-size: 1.15em;
+    line-height: 1.5;
+    max-width: 650px;
+    margin: 0 auto 35px auto;
+}
+.cont-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.item-servicio {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 24px;
+    text-align: left;
+    background-color: #ffffff;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    transition: border-color 0.3s, background-color 0.3s;
+}
+.item-servicio h3 {
+    color: #1a1a1a;
+    font-size: 1.25em;
+    margin: 0 0 10px 0;
+}
+.descripcion {
+    flex-grow: 1; /* empuja el precio al fondo y alinea las tarjetas */
+    color: #222222;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+}
+.fila-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.precio {
+    font-size: 1.2em;
+    font-weight: 900;/*el maximo de grosor disponible en CSS*/
+    color: #4da6ff;
+}
+.btn-seleccionar {
+    min-height: 48px;
+    padding: 12px 22px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #007BFF;
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+.btn-seleccionar:hover {
+    background-color: #004470;
+}
+.btn-seleccionar:focus-visible {
+    outline: 3px solid #4da6ff;
+    outline-offset: 2px;
+}
+/* Cuando está agregado */
+.item-servicio.seleccionado {
+    border-color: #007BFF;
+    background-color: #eaf4fb;
+}
+.item-servicio.seleccionado .btn-seleccionar {
+    background-color: #ffffff;
+    color: #007BFF;
+}
+/* Resumen de la cotización */
+.resumen {
+    max-width: 650px;
+    margin: 40px auto 0 auto;
+    padding: 28px;
+    text-align: left;
+    background-color: #333333;
+    color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.25);
+}
+.resumen h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.4em;
+    color: #4da6ff;
+}
+#lista-resumen {
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+    font-size: 1.1em;
+    line-height: 1.5;
+}
+#lista-resumen li {
+    padding: 10px 0;
+    border-bottom: 1px solid #666666;
+}
+#lista-resumen li.vacio {
+    border-bottom: none;
+}
+#total-pantalla {
+    margin: 0 0 8px 0;
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #ffffff;
+}
+.aviso {
+    margin: 0 0 22px 0;
+    color: #eeeeee;
+    line-height: 1.5;
+}
+#btn-cotizar-wa {
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    background-color: #25D366; /*Verde claro oficial de WhatsApp */
+}
+
+#btn-cotizar-wa:hover {
+    background-color: #128C7E; /*un poco más oscuro al pasar el cursor*/
+}
+
+/* Campo de ubicación */
+.etiqueta-zona {
+    display: block;
+    margin: 20px 0 8px 0;
+    font-size: 1.1em;
+    line-height: 1.4;
+}
+#zona {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 18px;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    border: 3px solid transparent;
+    border-radius: 8px;
+}
+#zona:focus-visible {
+    outline: 3px solid #4da6ff;
+}
+.error-zona {
+    min-height: 1.4em;
+    margin: 8px 0 12px 0;
+    color: #ffd166;
+    font-weight: bold;
+}
+
+/*Pie de Pagina*/
+.ppag{
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px 20px 20px;
+}
+.ppag h2{
+    color: #4da6ff;
+    margin-bottom: 10px;
+}
+/* --- BOTONES DE REDES SOCIALES --- */
+.botones-contacto {
+    margin: 25px 0;
+}
+
+.btn-redes {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 20px; /* Bordes muy redondeados estilo píldora */
+    color: #ffffff;
+    font-weight: bold;
+    /* Transición suave para el hover */
+    transition: background-color 0.3s;
+}
+
+/* Colores específicos para cada botón */
+.wa {
+    background-color: #25D366; /* verde más claro */
+}
+
+.wa:hover {
+    background-color: #128C7E;
+}
+
+.mail {
+    background-color: #555555;
+}
+
+.mail:hover {
+    background-color: #333333;
+}
+/*copyright*/
+.copyright{
+    margin-top: 40px;
+    font-size: 0.8em;
+    color: #aaaaaa;
+    border-top: 1px solid #333333;
+    padding-top: 15px;
+}
+/* columnas del footer*/
+.footer-columnas {
+    margin-top: 40px;
+    text-align: center; /* Centrar contenedor principal */
+}
+.columna {
+    display: inline-block; /*uno al lado del otro */
+    vertical-align: top;
+    width: 45%; /* Cada columna ocupa un poco menos de la mitad */
+    min-width: 300px;
+    margin: 0 2%;
+    text-align: left;
+}
+.columna h3 {
+    color: #4da6ff;
+    border-bottom: 1px solid #333333; /* línea sutil para separar el título */
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+.lista-horarios {
+    list-style-type: none;
+    padding: 0;
+    color: #cccccc;
+    line-height: 2; /* Separa un poco más los días*/
+}
+.texto-mapa {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+/* Auto ajuste a pantallas de celulares */
+@media screen and (max-width: 768px) {
+    .tarjeta {
+        width: 100%; /* Las tarjetas ahora ocuparán todo el ancho de la pantalla */
+        display: block; /* tarjetas una debajo de la otra */
+        margin: 20px 0; /* Espacio entre tarjetas */
+    }
+    .hero h1 {
+        font-size: 2.2em; /*el texto del banner es un poco mas pequeño*/
+    }
+    #logo { /*centrar logo y quitar float*/
+        float: none;
+        text-align: center;
+        margin-top: 15px;
+    }
+    .slogan {
+        display: block; /*se mueve debajo del titulo*/
+        margin-left: 0;
+        margin-top: 5px;
+        font-size: 13px; /* menor tamaño */
+    }
+    nav { /*menu centrado debajo del logo*/
+        float: none;
+        text-align: center;
+        margin-top: 15px;
+        padding-bottom: 10px;
+    }
+    nav li {
+        margin: 0 10px;
+    }
+    .columna {/* Las columnas del footer ocupan el 100% en celular */
+        width: 100%;
+        display: block;
+        margin: 30px 0;
+        text-align: center;
+    }
+}

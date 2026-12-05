@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--adaptar el ancho de pagina-->
+        <meta name="author" content="Irene Valladares López">
+        <title>Servicio LOTI | Aire acondicionado y refirgeración</title>
+        <link rel="stylesheet" href="estilos.css"/>
+    </head>
+    <body>
+        <header>
+            <!--Logo-->
+            <div id="logo">
+                <strong>Servicio LOTI</strong> 
+                <!-- Span para decirle al usuario claramente de qué es la pagina-->
+                <span class="slogan">| Aire acondicionado y refrigeración</span><!--para que se entienda desde un inicio de qué es la página-->
+            </div>
+            <!--Menu de Navegacion-->
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#cotizador">Cotizador</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!--Seccion principal banner-->
+        <section id="inicio" class="hero">
+            <div class="h-cont">
+                <h1>Tu equipo en las mejores manos</h1>
+                <p>Soluciones rápidas y garantizadas para que el clima de tu hogar o negocio nunca sea un problema. <br>Atención experta cuando más lo necesitas.</p>
+                <a href="#cotizador" class="btn-principal">Solicitar Cotización</a>
+            </div>
+        </section>
+        <!--Seccion de Servicios-->
+        <section id="servicios" class="sc-servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="cont-tarjetas">
+                <!--T1: Aire Acondicionado -->
+                <article class="tarjeta">
+                    <img src="img/aire.jpg" alt="Aire Acondicionado" class="img-servicio"/>
+                    <h3>Aire Acondicionado</h3>
+                    <p> Instalación y mantenimiento de equipos tipo mini split y sistemas centrales. </p>
+                </article>
+                <!--T2: Refrigeración -->
+                <article class="tarjeta">
+                    <img src="img/refrig.jpg" alt="Refrigeración Comercial" class="img-servicio"/>
+                    <h3>Refrigeración</h3>
+                    <p>Reparación de vitrinas, cámaras frigoríficas y refrigeradores comerciales.</p>
+                </article>
+                <!--T3: Mantenimiento -->
+                <article class="tarjeta">
+                    <img src="img/mant.jpg" alt="Mantenimiento Preventivo" class="img-servicio"/>
+                    <h3>Mantenimiento Preventivo</h3>
+                    <p>Mantenimiento programado con garantía de servicio para extender la vida útil y la eficiencia de tus equipos.</p>
+                </article>
+            </div>
+        </section>
+        <!--Cotizador: selección de servicios y suma-->
+        <section id="cotizador" class="seccion-cotizador">
+            <h2>Cotiza tu servicio</h2>
+            <p class="intro-cotizador">Elige lo que necesitas y calcula un precio estimado. El precio final se confirma al revisar tu equipo.</p>
+
+            <div class="cont-items">
+                <div class="item-servicio" data-nombre="Revisión y diagnóstico a domicilio" data-precio="350">
+                    <h3>Revisión y diagnóstico a domicilio</h3>
+                    <p class="descripcion">Revisamos tu equipo en tu domicilio y te decimos qué falla tiene y cuánto costaría repararlo.</p>
+                    <div class="fila-precio">
+                        <span class="precio">Desde $350</span>
+                        <button class="btn-seleccionar" aria-pressed="false">Agregar</button>
+                    </div>
+                </div>
+
+                <div class="item-servicio" data-nombre="Mantenimiento preventivo mini split" data-precio="650">
+                    <h3>Mantenimiento preventivo mini split</h3>
+                    <p class="descripcion">Limpieza profunda, revisión de desagüe y funcionamiento general.</p>
+                    <div class="fila-precio">
+                        <span class="precio">Desde $650</span>
+                        <button class="btn-seleccionar" aria-pressed="false">Agregar</button>
+                    </div>
+                </div>
+
+                <div class="item-servicio" data-nombre="Carga de gas refrigerante" data-precio="900">
+                    <h3>Carga de gas refrigerante</h3>
+                    <p class="descripcion">Cuando el equipo prende pero no enfría. Se confirma después de la revisión.</p>
+                    <div class="fila-precio">
+                        <span class="precio">Desde $900</span>
+                        <button class="btn-seleccionar" aria-pressed="false">Agregar</button>
+                    </div>
+                </div>
+
+                <div class="item-servicio" data-nombre="Mantenimiento de refrigeración comercial" data-precio="800">
+                    <h3>Mantenimiento de refrigeración comercial</h3>
+                    <p class="descripcion">Vitrinas, cámaras frigoríficas y refrigeradores de negocio.</p>
+                    <div class="fila-precio">
+                        <span class="precio">Desde $800</span>
+                        <button class="btn-seleccionar" aria-pressed="false">Agregar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resumen">
+                <h3>Tu cotización estimada</h3>
+                <ul id="lista-resumen"></ul>
+                <p id="total-pantalla">Total estimado: $0 MXN</p>
+
+                <label for="zona" class="etiqueta-zona">¿En qué colonia y alcaldía o municipio está tu equipo? (obligatorio)</label>
+                <input type="text" id="zona" placeholder="Ej. Del Valle, Benito Juárez">
+                <p id="error-zona" class="error-zona" role="alert"></p>
+
+                <p class="aviso">El costo de la visita depende de tu zona y, si contratas la reparación, queda incluida. El precio final se confirma al revisar tu equipo.</p>
+                <a id="btn-cotizar-wa" href="#" target="_blank" class="btn-principal" style="display: none;">Enviar cotización por WhatsApp</a>
+            </div>
+        </section>
+        <!--Pie de Página y Contacto-->
+        <footer id="contacto" class="ppag">
+            <div class="f-cont">
+                <h2>¿Quieres más información?</h2>
+                <p>Escríbenos si prefieres platicar tu caso con más detalle o buscas un servicio más específico.</p>
+                <div class="botones-contacto">
+                    <!-- Botón de WhatsApp (Abre en pestaña nueva) -->
+                    <a href="https://wa.me/525512423812" id="wa-footer" target="_blank" class="btn-redes wa">WhatsApp</a>
+                    <!-- Dejamos el mailto como opción secundaria -->
+                    <a href="mailto:lopetorre82@gmail.com" class="btn-redes mail">Correo</a>
+                </div>
+                <!-- Alternativa para quienes prefieren copiar y pegar el correo -->
+                <p>O escríbenos directamente a: <strong>lopetorre82@gmail.com</strong></p>
+                <!-- Contenedor para dividir el footer en dos columnas -->
+                <div class="footer-columnas"> 
+                    <div class="columna"> <!-- Columna Izquierda: Horarios -->
+                        <h3>Horarios de Atención</h3>
+                        <ul class="lista-horarios">
+                            <li><strong>Lunes a Viernes:</strong> 9:00 am - 5:00 pm</li>
+                            <li><strong>Sábados:</strong> 9:00 am - 2:00 pm</li>
+                            <li><strong>Domingos:</strong> Solo revisiones, previa cita</li>
+                        </ul>
+                    </div>
+                    <div class="columna"> <!-- Columna Derecha: Mapa -->
+                        <h3>Nuestra Zona de Cobertura</h3>
+                        <p class="texto-mapa">Brindamos servicio a domicilio en toda la CDMX y área metropolitana.</p>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d240833.4237073661!2d-99.23122176467362!3d19.414349479361623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce0026db097507%3A0x54061076265ee841!2sCiudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx" width="100%" height="200" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                </div>
+                <p class="copyright">&copy; 2026 Servicio LOTI. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+        <script src="app.js"></script>
+    </body>
+</html>
