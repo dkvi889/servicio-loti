@@ -1,6 +1,6 @@
 //SCRIPT DEL COTIZADOR
 // Número de WhatsApp del negocio: se cambia solo aquí
-const numeroWa = "525519107821";
+const numeroWa = "525512423812";
 
 // El botón del footer usa el mismo número
 const waFooter = document.getElementById('wa-footer');
